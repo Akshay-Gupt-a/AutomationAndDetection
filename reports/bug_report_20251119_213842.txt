@@ -1,0 +1,123 @@
+Hardcoded welcome message detected. Externalize the message to a configuration file.
+======================================================================
+
+Bug Detection Report
+======================================================================
+
+REPOSITORY: https://github.com/Akshay-Gupt-a/Normal-Spring-Boot-Project-For-testing-
+BRANCH: feature/welcome-message
+DATE: 2025-11-19 21:38:42
+======================================================================
+
+EXECUTIVE SUMMARY:
+Hardcoded welcome message detected. Externalize the message to a configuration file.
+
+TOTAL BUGS FOUND: 1
+======================================================================
+
+BULLET SUMMARY:
+----------------------------------------------------------------------
+- Analysis: The analysis of the repository `Akshay-Gupt-a/Normal-Spring-Boot-Project-For-testing-` branch `feature/welcome-message` reveals a potential bug related to hardcoding the welcome message. The application's core functionality revolves around displaying a welcome message, and currently, this message is directly embedded within the code. This approach limits the application's adaptability and maintain...
+- Attribution: The hardcoded welcome message was introduced by Akshay-Gupt-a in the initial commit.
+- Fix Suggestions: To address the hardcoded welcome message, I recommend externalizing the message into a configuration file (e.g., application.properties or application.yml). The application can then read the message from this file at runtime. This approach provides flexibility, allowing users to customize the welcome message without altering the code. Update the code to read the message from the configuration file...
+- Bug Report: Hardcoded welcome message detected. Externalize the message to a configuration file.
+- Key Bug: src/main/java/com/example/normalSpringBootProject/NormalSpringBootProjectApplication.java:16 – The welcome message is hardcoded, making it difficult to change without modifying and recompiling the code.
+- Next Step: Externalize the welcome message to application.properties or application.yml.
+----------------------------------------------------------------------
+
+RESPONSIBLE AUTHORS: Akshay-Gupt-a
+======================================================================
+
+BUGS DETECTED:
+======================================================================
+
+Bug #1:
+  File: src/main/java/com/example/normalSpringBootProject/NormalSpringBootProjectApplication.java
+  Line: 16
+  Description: The welcome message is hardcoded, making it difficult to change without modifying and recompiling the code.
+
+======================================================================
+
+BUG HIGHLIGHTS:
+----------------------------------------------------------------------
+* `src/main/java/com/example/normalSpringBootProject/NormalSpringBootProjectApplication.java:16` - The welcome message is hardcoded, making it difficult to change without modifying and recompiling the code.
+----------------------------------------------------------------------
+
+NEXT STEPS:
+----------------------------------------------------------------------
+- Externalize the welcome message to application.properties or application.yml.
+- Modify the code to read the welcome message from the configuration file.
+- Test the changes to ensure the welcome message is displayed correctly.
+----------------------------------------------------------------------
+
+GIT ATTRIBUTION:
+======================================================================
+  File: src/main/java/com/example/normalSpringBootProject/NormalSpringBootProjectApplication.java:16
+  Commit: 92558f4c
+  Author: Akshay-Gupt-a
+  Date: 2024-02-26T08:47:35Z
+
+======================================================================
+
+RECOMMENDED FIXES (Summary):
+======================================================================
+To address the hardcoded welcome message, I recommend externalizing the message into a configuration file (e.g., application.properties or application.yml). The application can then read the message from this file at runtime. This approach provides flexibility, allowing users to customize the welcome message without altering the code. Update the code to read the message from the configuration file and display it.
+
+======================================================================
+
+DETAILED REPORT:
+======================================================================
+# Bug Detection Report
+
+**Repository:** https://github.com/Akshay-Gupt-a/Normal-Spring-Boot-Project-For-testing-
+**Branch:** feature/welcome-message
+
+## Summary
+
+**Total Bugs Found:** 1
+
+**Responsible Authors:** Akshay-Gupt-a
+
+## Analysis Details
+
+The analysis of the repository `Akshay-Gupt-a/Normal-Spring-Boot-Project-For-testing-` branch `feature/welcome-message` reveals a potential bug related to hardcoding the welcome message. The application's core functionality revolves around displaying a welcome message, and currently, this message is directly embedded within the code. This approach limits the application's adaptability and maintainability. Changing the welcome message requires modifying and recompiling the code, which is inefficient and error-prone. A better approach would involve externalizing the message, allowing it to be configured without code changes.
+
+## Bug Report (Markdown)
+
+# Bug Report
+
+## Project
+Akshay-Gupt-a/Normal-Spring-Boot-Project-For-testing-
+
+## Branch
+feature/welcome-message
+
+## Issue
+The welcome message is hardcoded in `src/main/java/com/example/normalSpringBootProject/NormalSpringBootProjectApplication.java` at line 16. This makes it difficult to modify the message without code changes and recompilation.
+
+## Recommendation
+Externalize the welcome message to a configuration file. Read the message from the configuration file at runtime.
+
+## Bugs Detected
+
+### Bug 1
+- **File:** `src/main/java/com/example/normalSpringBootProject/NormalSpringBootProjectApplication.java`
+- **Line:** 16
+- **Description:** The welcome message is hardcoded, making it difficult to change without modifying and recompiling the code.
+
+## Git Attribution
+
+The hardcoded welcome message was introduced by Akshay-Gupt-a in the initial commit.
+
+## Recommended Fixes
+
+To address the hardcoded welcome message, I recommend externalizing the message into a configuration file (e.g., application.properties or application.yml). The application can then read the message from this file at runtime. This approach provides flexibility, allowing users to customize the welcome message without altering the code. Update the code to read the message from the configuration file and display it.
+
+
+
+======================================================================
+
+
+This is an automated report from the Bug Detection System.
+Generated on 2025-11-19 21:38:42
+======================================================================

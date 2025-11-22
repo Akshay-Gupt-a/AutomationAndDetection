@@ -1,0 +1,11 @@
+agno==2.2.6
+python-dotenv
+pymongo
+requests
+PyGithub
+google-genai
+fastapi
+uvicorn
+slack-sdk
+jira
+fpdf
